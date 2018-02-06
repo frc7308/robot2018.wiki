@@ -18,8 +18,6 @@ Using a caffe object detection structure and a prebuilt model from Google, we su
 
 You can use our models and datasets by following the links below.
 
-(Model)[https://github.com/DeepVisionFRC/powercube-detection]
-
-(Dataset)[https://github.com/DeepVisionFRC/powercube-detection]
-
-(Inferencing)[https://github.com/DeepVisionFRC/powercube-detection]
+[Model](https://github.com/DeepVisionFRC/powercube-detection)
+[Dataset](https://github.com/DeepVisionFRC/powercube-detection)
+[Inferencing](https://github.com/DeepVisionFRC/powercube-detection)
